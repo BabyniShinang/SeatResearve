@@ -1,0 +1,24 @@
+[
+    {
+        "id": "r_6935683c4522c0.28916880",
+        "user": "superdoogo@gmail.com",
+        "people": 11,
+        "date": "2025-12-12",
+        "time": "12:30",
+        "location": "Harborlight Diner",
+        "purpose": "Eat-All-You-Can",
+        "createdAt": "2025-12-07T12:42:52+01:00",
+        "updatedAt": "2025-12-07T12:46:07+01:00"
+    },
+    {
+        "id": "r_69356eb31d4900.01527889",
+        "user": "superdoogo@gmail.com",
+        "people": 10,
+        "date": "2026-11-11",
+        "time": "11:11",
+        "location": "Harborlight Diner",
+        "purpose": "Swimming",
+        "createdAt": "2025-12-07T13:10:27+01:00",
+        "updatedAt": "2025-12-07T13:11:00+01:00"
+    }
+]
